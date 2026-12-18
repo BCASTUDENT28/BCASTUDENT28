@@ -15,6 +15,7 @@
 | Project | What I built | Stack |
 | --- | --- | --- |
 | [Saini Medical Store](https://sainimedicalstore.com) | Online pharmacy for a Phagwara store running since 1989: medicine search by name or salt, prescription upload, order tracking, admin for inventory, suppliers and purchase orders | Next.js, NestJS, PostgreSQL, Redis, Razorpay |
+| [JK Ayurveda](https://www.jkayurveda.com) | Website for a third-generation Ayurvedic brand from Goraya: WebGL poster wall, 3D product shelf, an admin the owner uses to edit content, and lead forms that save to Google Sheets with email alerts and a WhatsApp fallback | Vite, JavaScript, Three.js, GSAP, Sveltia CMS |
 | DG Herbal (launching soon) | D2C herbal store with partial COD, Shiprocket shipping, loyalty and a custom admin; ~770 automated tests | Medusa v2, Next.js, PostgreSQL, Redis |
 
 Client code is private. Case studies on request.
